@@ -1,0 +1,3 @@
+Eritrea: Proclamation No. 95/1997 A Proclamation to Provide For the Registration of Land and Other Immovable Property Whereas the Government of Eritrea has promulgated Proclamation No. 58/1994, aimed at changing the system of land tenure in Eritrea; and given that the Proclamation states that all land belongs to the State, but provides for the allocation of certain private rights over land, such as tiesa, agricultural usufruct and leasehold;
+Whereas effective implementation of Proclamation No. 58/94 and expediting of the national economic development require introduction of an efficient, simple and modern system for the registration of land and other immovables;
+The following is, therefore, proclaimed.
