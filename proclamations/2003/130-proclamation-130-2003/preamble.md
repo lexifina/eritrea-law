@@ -1,0 +1,21 @@
+PROCLAMATION No. 130/2003
+THE CIVIL AVIATION PROCLAMATION
+
+Preamble
+
+WHEREAS, the role of an independent Civil Aviation Authority, which provides for the
+regulation and promotion of civil aviation, and which fosters its safe development, is
+considered vital to the socio-economic progress of the State of Eritrea;
+
+WHEREAS, the State of Eritrea is a Signatory to the Convention on International Civil
+Aviation (Chicago Convention, signed at Chicago on 7 December 1944), and is
+obligated to adopt measures to insure safety through conformity with international
+standards in its safety oversight obligations;
+
+WHEREAS, the fundamental elements of national safety oversight are legislation
+establishing and empowering a civil aviation authority in the State of Eritrea, and the
+promulgation of specific operating regulations for civil aviation;
+
+NOW, THEREFORE, it is proclaimed as follows:
+
+PART I. GENERAL
