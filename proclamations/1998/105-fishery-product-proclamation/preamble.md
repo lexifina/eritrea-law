@@ -1,0 +1,1 @@
+PROCLAMATION 105/1998 THE FISHERY PRODUCT PROCLAMATION Whereas, the Government of Eritrea is aware of the potential for developing the fishery resources of Eritrea and of its responsibility to ensure that the health conditions for the production and the placing on the market of fishery products for human consumption are met. NOW, THEREFORE, the following law is proclaimed.
