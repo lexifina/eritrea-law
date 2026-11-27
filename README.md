@@ -65,7 +65,7 @@ The Constitution is credited to itself, and each treaty action after the first t
 
 - **Law in force under the Constitution.** The 1997 Constitution has never been implemented; its files are the text as ratified, not law that applies.
 - **A clean Civil Code.** The only copy found is a scan; its text here is the copy's own OCR layer, with its errors. Articles whose heading the layer garbled beyond recognition are merged into the article before (listed in `codes/civil-code/README.md`).
-- **Most Proclamations and Legal Notices** of the Gazette of Eritrean Laws: only those FAOLEX holds with a text layer are here (mostly fisheries, land, mining, customs, investment, labour, environment); the Government publishes no official online copy. No case law.
+- **Most Proclamations and Legal Notices** of the Gazette of Eritrean Laws: only those FAOLEX (and, for one Proclamation, the Tobacco Control Laws library) holds with a text layer are here (mostly fisheries, land, mining, customs, investment, labour, environment); the Government publishes no official online copy. No case law.
 - **Amendments.** Each code is one text, its 2015 edition; the copies record no later amendments. Amending Proclamations and Legal Notices are filed as laws of their own; the laws they amend are not consolidated.
 - **The Penal Code's five annexes** (charts of graduated classes and of aggravating, mitigating and recidivism circumstances), whose layout the PDF's text layer does not keep.
 - **Treaty texts, and every treaty.** `treaties/` holds facts only (the action and its date), from a selected set of UN Treaty Collection status pages.
