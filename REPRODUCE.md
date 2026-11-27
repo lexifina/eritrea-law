@@ -46,6 +46,10 @@ Each commit is dated at noon (Africa/Asmara) on the day the change took effect. 
 
 When a law gives no date of its own, the default rule applies: No date of entry into force is recorded: the Constitution was ratified on 23 May 1997 and, per the Government, has not been implemented. The ratification date is used as the version date. https://www.wipo.int/wipolex/en/legislation/details/8937
 
+## Later additions (appended commits)
+
+After the first build, the Civil Code (2015, WIPO Lex ER003) and 30 Proclamations and 40 Legal Notices (FAOLEX copies, from the public FAOLEX sitemaps) were appended as dated commits on top of this history, and the codes were moved into `codes/` by one pure-rename commit. Those commits are made by the Lexifina runner (`scripts/eritrea-law/runner`: `er_fetch.py`, `er_pdf.py`, `er_parse.py`, `er_build.py`), which reads only each PDF's own text layer and never runs OCR. The rules are in [STRUCTURE.md](STRUCTURE.md); every commit carries `In-force`, `In-force-basis`, `Source` and `Source-status` trailers. `tools/check_repo.py` covers the first build only.
+
 ## How the history is built
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
