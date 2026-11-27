@@ -48,7 +48,7 @@ When a law gives no date of its own, the default rule applies: No date of entry 
 
 ## Later additions (appended commits)
 
-After the first build, the Civil Code (2015, WIPO Lex ER003) and 30 Proclamations and 40 Legal Notices (FAOLEX copies, from the public FAOLEX sitemaps) were appended as dated commits on top of this history, and the codes were moved into `codes/` by one pure-rename commit. Those commits are made by the Lexifina runner (`scripts/eritrea-law/runner`: `er_fetch.py`, `er_pdf.py`, `er_parse.py`, `er_build.py`), which reads only each PDF's own text layer and never runs OCR. The rules are in [STRUCTURE.md](STRUCTURE.md); every commit carries `In-force`, `In-force-basis`, `Source` and `Source-status` trailers. `tools/check_repo.py` covers the first build only.
+After the first build, the Civil Code (2015, WIPO Lex ER003) and 30 Proclamations and 40 Legal Notices (FAOLEX copies, from the public FAOLEX sitemaps) were appended as dated commits on top of this history, followed (2026-11-27) by Proclamation No. 68/1995 and No. 114/2001 (FAOLEX records whose number or day the copy settles; see `FIX` in `er_build.py`) and Proclamation No. 117/2001 (from Tobacco Control Laws), and the codes were moved into `codes/` by one pure-rename commit. Those commits are made by the Lexifina runner (`scripts/eritrea-law/runner`: `er_fetch.py`, `er_pdf.py`, `er_parse.py`, `er_build.py`), which reads only each PDF's own text layer and never runs OCR. The rules are in [STRUCTURE.md](STRUCTURE.md); every commit carries `In-force`, `In-force-basis`, `Source` and `Source-status` trailers. `tools/check_repo.py` covers the first build only.
 
 ## How the history is built
 
