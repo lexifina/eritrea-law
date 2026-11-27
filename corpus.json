@@ -1,0 +1,30 @@
+{
+  "corpus": "er/national/acts",
+  "name": "Eritrean law: the 2015 codes, the 1997 Constitution (never in force), and Proclamations and Legal Notices of the Gazette of Eritrean Laws",
+  "label": "Eritrea",
+  "language": "en",
+  "dates": {
+    "commit": "in-force",
+    "other_trailers": [
+      "In-force-basis",
+      "Enacted",
+      "Source",
+      "Source-status",
+      "Text-source",
+      "Kind"
+    ],
+    "time": "12:00 Africa/Asmara (UTC+3)"
+  },
+  "in_force_trailer": "In-force",
+  "has_future_branch": false,
+  "author": "the Proclamation or Legal Notice itself; the codes and the Constitution as first versions",
+  "citation": {
+    "file": "((?:codes/[^/]+(?:/[0-9]{4}-[0-9]{4})?)|(?:proclamations/[0-9]{4}/[^/]+)|(?:legal-notices/[0-9]{4}/[^/]+)|constitution)/art-0*([0-9]+)\\.md",
+    "cites": "(^|[^0-9])(Article|Art\\.) ?{n}\\b"
+  },
+  "sources": [
+    "https://faolex.fao.org",
+    "https://www.wipo.int/wipolex",
+    "https://www.refworld.org"
+  ]
+}
