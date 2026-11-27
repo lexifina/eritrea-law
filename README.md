@@ -9,11 +9,11 @@ The law of Eritrea as a git history: one file per provision, one commit per vers
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Eritrea's national law, which global-law reads at `eritrea/national/acts/`.
 
-**What is in it now:** the Constitution of Eritrea as ratified on 23 May 1997 (its preamble and Articles 1 to 59), a text never brought into effect; the Penal Code (preamble and Articles 1 to 396), the Criminal Procedure Code (Articles 1 to 197) and the Civil Procedure Code (Articles 1 to 501) of 2015, each in one version; Eritrea's 33 actions on 30 multilateral treaties, as facts from the UN Treaty Collection; and legal-system facts from Wikidata. Each act's folder has a README listing its provisions.
+**What is in it now:** the Constitution of Eritrea as ratified on 23 May 1997 (its preamble and Articles 1 to 59), a text never brought into effect; the Penal Code (preamble and Articles 1 to 396), the Criminal Procedure Code (Articles 1 to 197), the Civil Procedure Code (Articles 1 to 501) and the Civil Code (2,753 of its 2,780 articles) of 2015, each in one version; 30 Proclamations and 40 Legal Notices of the Gazette of Eritrean Laws from 1994 to 2017, among them the Labour Proclamation No. 118/2001, the Land Proclamation No. 58/1994 and the Customs Proclamation No. 112/2000, each as enacted; Eritrea's 33 actions on 30 multilateral treaties, as facts from the UN Treaty Collection; and legal-system facts from Wikidata. Each act's folder has a README listing its provisions.
 
-Each act is a folder (`constitution/`, `penal-code/`, `criminal-procedure-code/`, `civil-procedure-code/`) with one file per article: `constitution/art-01.md` is Article 1 of the Constitution, `penal-code/art-001.md` Article 1 of the Penal Code. In the codes, part, book, title and chapter headings open the article that follows them.
+Each act is a folder (`constitution/`; the codes in `codes/penal-code/`, `codes/criminal-procedure-code/`, `codes/civil-procedure-code/` and `codes/civil-code/`, the last in blocks of 1,000 articles; `proclamations/<year>/<NNN>-<slug>/` and `legal-notices/<year>/<NNN>-<slug>/`) with one file per article: `constitution/art-01.md` is Article 1 of the Constitution, `codes/penal-code/art-001.md` Article 1 of the Penal Code, `proclamations/2001/118-labour-proclamation-of-eritrea/art-001.md` Article 1 of the Labour Proclamation. [STRUCTURE.md](STRUCTURE.md) gives the layout and the dating rules. In the codes, part, book, title and chapter headings open the article that follows them.
 
-The text is in English, as the copies used print it: the English text of the Constitution and the Ministry of Justice's English editions of the codes. Other language versions are not part of this record.
+The text is in English, as the copies used print it: the English text of the Constitution, the Ministry of Justice's English editions of the codes, and the English pages of the bilingual Gazette. Other language versions (Tigrinya, Arabic) are not part of this record. Most Gazette copies and the Civil Code are scans: their text is the copy's own text layer, OCR errors included (`Text-source: publisher OCR`); no OCR was run by us.
 
 ## Questions as git commands
 
@@ -48,10 +48,11 @@ Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local M
 Each commit is dated at noon, Africa/Asmara, on the day the version took effect, and carries it in its `In-force:` trailer:
 
 - the Constitution: 23 May 1997, the day the Constituent Assembly ratified it. It has never been brought into effect, so it has no day of entry into force and the ratification day stands in for one;
-- the three codes: 15 May 2015, the date of the Minister of Justice's foreword to the 2015 edition. The Penal Code (Art. 3) and the Civil Procedure Code (Art. 1(1)) come into force on publication in the Gazette of Eritrean Laws, a date the copies used do not print; the Criminal Procedure Code names no day;
+- the four codes: 15 May 2015, the date of the Minister of Justice's foreword to the 2015 edition. The Penal Code (Art. 3) and the Civil Procedure Code (Art. 1(1)) come into force on publication in the Gazette of Eritrean Laws, a date the copies used do not print; the Criminal Procedure Code names no day;
+- Proclamations and Legal Notices: the day of the Gazette issue that published them, since each enters into force on publication (the masthead date on the copy, or the FAOLEX record's date of text); a copy that gives no reliable day is held;
 - treaty actions: the day of each signature, ratification, accession or acceptance; legal-system facts: the fact's own date where Wikidata gives one, otherwise the day they were read, 30 October 2026.
 
-The Constitution is credited to itself, and each treaty action after the first to that action. Each code is credited to the Ministry of Justice as the oldest version available, since no earlier text is available; the first treaty version (the 1993 acceptance of the WHO Constitution) and the legal-system facts are credited to their sources. The committer is always Lexifina.
+The Constitution is credited to itself, and each treaty action after the first to that action. Each Proclamation and Legal Notice is credited to itself. Each code is credited to the Ministry of Justice as the oldest version available, since no earlier text is available; the first treaty version (the 1993 acceptance of the WHO Constitution) and the legal-system facts are credited to their sources. The committer is always Lexifina.
 
 ## How it is checked
 
@@ -63,9 +64,9 @@ The Constitution is credited to itself, and each treaty action after the first t
 ## What it does not show
 
 - **Law in force under the Constitution.** The 1997 Constitution has never been implemented; its files are the text as ratified, not law that applies.
-- **The Civil Code of 2015.** The only copy found is a scan with machine-read (OCR) text, so it is not used; of the 2015 codes, only the Penal, Criminal Procedure and Civil Procedure Codes are here.
-- **Proclamations and legal notices** of the Gazette of Eritrean Laws, and case law: none yet.
-- **Amendments.** Each code is one text, its 2015 edition; the copies record no later amendments.
+- **A clean Civil Code.** The only copy found is a scan; its text here is the copy's own OCR layer, with its errors. Articles whose heading the layer garbled beyond recognition are merged into the article before (listed in `codes/civil-code/README.md`).
+- **Most Proclamations and Legal Notices** of the Gazette of Eritrean Laws: only those FAOLEX holds with a text layer are here (mostly fisheries, land, mining, customs, investment, labour, environment); the Government publishes no official online copy. No case law.
+- **Amendments.** Each code is one text, its 2015 edition; the copies record no later amendments. Amending Proclamations and Legal Notices are filed as laws of their own; the laws they amend are not consolidated.
 - **The Penal Code's five annexes** (charts of graduated classes and of aggravating, mitigating and recidivism circumstances), whose layout the PDF's text layer does not keep.
 - **Treaty texts, and every treaty.** `treaties/` holds facts only (the action and its date), from a selected set of UN Treaty Collection status pages.
 
