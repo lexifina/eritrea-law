@@ -13,7 +13,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 Each act is a folder (`constitution/`; the codes in `codes/penal-code/`, `codes/criminal-procedure-code/`, `codes/civil-procedure-code/` and `codes/civil-code/`, the last in blocks of 1,000 articles; `proclamations/<year>/<NNN>-<slug>/` and `legal-notices/<year>/<NNN>-<slug>/`) with one file per article: `constitution/art-01.md` is Article 1 of the Constitution, `codes/penal-code/art-001.md` Article 1 of the Penal Code, `proclamations/2001/118-labour-proclamation-of-eritrea/art-001.md` Article 1 of the Labour Proclamation. [STRUCTURE.md](STRUCTURE.md) gives the layout and the dating rules. In the codes, part, book, title and chapter headings open the article that follows them.
 
-The text is in English, as the copies used print it: the English text of the Constitution, the Ministry of Justice's English editions of the codes, and the English pages of the bilingual Gazette. Other language versions (Tigrinya, Arabic) are not part of this record. Most Gazette copies and the Civil Code are scans: their text is the copy's own text layer, OCR errors included (`Text-source: publisher OCR`); no OCR was run by us.
+The text is in English where the copies used print it: the English text of the Constitution, the Ministry of Justice's English editions of the codes, and the English pages of the Gazette. Proclamations and Legal Notices added from the Library of Congress copies of the Gazette (from 14 December 2026) are in the language the issue prints them in: the Tigrinya pages, or the English pages where the act was printed in English; Arabic pages are not part of this record. Most Gazette copies and the Civil Code are scans: the FAOLEX and WIPO copies' text is the copy's own text layer, OCR errors included (`Text-source: publisher OCR`); the Library of Congress copies have no text layer and their text is our OCR, not corrected (`Text-source: OCR by Lexifina`).
 
 ## Questions as git commands
 
@@ -65,7 +65,7 @@ The Constitution is credited to itself, and each treaty action after the first t
 
 - **Law in force under the Constitution.** The 1997 Constitution has never been implemented; its files are the text as ratified, not law that applies.
 - **A clean Civil Code.** The only copy found is a scan; its text here is the copy's own OCR layer, with its errors. Articles whose heading the layer garbled beyond recognition are merged into the article before (listed in `codes/civil-code/README.md`).
-- **Most Proclamations and Legal Notices** of the Gazette of Eritrean Laws: only those FAOLEX (and, for one Proclamation, the Tobacco Control Laws library) holds with a text layer are here (mostly fisheries, land, mining, customs, investment, labour, environment); the Government publishes no official online copy. No case law.
+- **Some Proclamations and Legal Notices** of the Gazette of Eritrean Laws: the Library of Congress holds Proclamations 1-179 and Legal Notices 1-127 (except Legal Notices 62, 88-93 and 95); those whose OCR text does not show the act's own number, an in-force day and the issue's masthead day are held, not guessed. The Government publishes no official online copy. No case law.
 - **Amendments.** Each code is one text, its 2015 edition; the copies record no later amendments. Amending Proclamations and Legal Notices are filed as laws of their own; the laws they amend are not consolidated.
 - **The Penal Code's five annexes** (charts of graduated classes and of aggravating, mitigating and recidivism circumstances), whose layout the PDF's text layer does not keep.
 - **Treaty texts, and every treaty.** `treaties/` holds facts only (the action and its date), from a selected set of UN Treaty Collection status pages.
@@ -76,6 +76,7 @@ The Constitution is credited to itself, and each treaty action after the first t
 | --- | --- | --- | --- |
 | [WIPO Lex](https://www.wipo.int/wipolex/en/legislation/details/8937) | The Constitution of Eritrea (ER001), English PDF | no, the text as ratified | An intergovernmental host; the Government publishes no official online copy |
 | [Refworld](https://www.refworld.org) (UNHCR) | The Ministry of Justice's 2015 English editions of the Penal, Criminal Procedure and Civil Procedure Codes | no, the 2015 edition | The host of the copies; `REPRODUCE.md` gives each document's address |
+| [Library of Congress](https://www.loc.gov/) | Gazette of Eritrean Laws: scans of each Proclamation and Legal Notice (tile.loc.gov `lleritrea` collection) | each act as published | A secondary copy; no text layer, read by our OCR (Tesseract 5.4: `amh` model for the Tigrinya pages, `eng` for English prints), not corrected |
 | [UN Treaty Collection](https://treaties.un.org/) | Treaty status pages | each action on its date | Facts only, no treaty text |
 | [Wikidata](https://www.wikidata.org/wiki/Q986) | Legal-system facts | as read on 30 October 2026 | CC0 1.0 |
 
